@@ -1,6 +1,6 @@
 .footer {
-  background-color: #1F2937;
-  color: #F9FAFB;
+  background-color: #1f2937;
+  color: #f9fafb;
   padding: 4rem 0 0;
 }
 
@@ -17,18 +17,18 @@
   font-size: 1.5rem;
   font-weight: 700;
   margin-bottom: 1rem;
-  color: #F9FAFB;
+  color: #f9fafb;
 }
 
 .section h4 {
   font-size: 1rem;
   font-weight: 600;
   margin-bottom: 1rem;
-  color: #F9FAFB;
+  color: #f9fafb;
 }
 
 .section p {
-  color: #D1D5DB;
+  color: #d1d5db;
   margin-bottom: 1.5rem;
   max-width: 300px;
 }
@@ -43,13 +43,13 @@
 }
 
 .section ul li a {
-  color: #D1D5DB;
+  color: #d1d5db;
   text-decoration: none;
   transition: color 0.2s;
 }
 
 .section ul li a:hover {
-  color: #F9FAFB;
+  color: #f9fafb;
 }
 
 .bottom {
@@ -65,7 +65,7 @@
 }
 
 .bottom p {
-  color: #D1D5DB;
+  color: #d1d5db;
 }
 
 .legal {
@@ -74,13 +74,32 @@
 }
 
 .legal a {
-  color: #D1D5DB;
+  color: #d1d5db;
   text-decoration: none;
   transition: color 0.2s;
 }
 
 .legal a:hover {
-  color: #F9FAFB;
+  color: #f9fafb;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .section h3 {
+    font-size: 1.35rem;
+  }
+
+  .section p {
+    max-width: 260px;
+  }
+
+  .bottom .container {
+    padding: 0 1rem;
+  }
 }
 
 @media (max-width: 768px) {
@@ -100,5 +119,32 @@
 
   .legal {
     justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 3rem 0 0;
+  }
+
+  .section h3 {
+    font-size: 1.25rem;
+  }
+
+  .section p {
+    font-size: 0.95rem;
+  }
+
+  .bottom {
+    margin-top: 3rem;
+  }
+
+  .legal {
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .legal a {
+    font-size: 0.9rem;
   }
 }

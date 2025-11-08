@@ -1,37 +1,77 @@
-.Who{
-    padding: 1rem;
+.Who {
+  padding: 1rem;
 }
-.Who h1{
-    font-size: 4rem;
-    margin: 1rem 4rem;
+.Who h1 {
+  font-size: 4rem;
+  margin: 1rem 4rem;
+}
+.whotitle p {
+  width: 50%;
+  height: 30%;
+  margin: 0rem 4rem;
+  font-size: 1.2rem;
+  color: rgb(60, 60, 60);
+  overflow: hidden;
+}
+.whotitle {
+  position: absolute;
+  padding-top: 5rem;
+}
+.cardimg {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  border: 2px solid black;
+}
+@media (max-width: 1024px) {
+  .Who {
+    padding: 1rem 2rem;
+  }
 
-}
-.whotitle p{
-width: 50%;
-height: 30%;
-    margin: 0rem 4rem;
-    font-size: 1.2rem;
-    color: rgb(60, 60, 60);
-    overflow: hidden;
-}
-.whotitle{
-    
-    position: absolute;
-    padding-top: 5rem;
-}
-.cardimg{
-    width: 100%;
-    height: 100%;
-    border-radius: 10px;
-    border: 2px solid black;
+  .Who h1 {
+    font-size: 3rem;
+    margin: 1rem 2rem;
+  }
+
+  .whotitle {
+    position: relative;
+    padding-top: 3rem;
+  }
+
+  .whotitle p {
+    width: 70%;
+    margin: 0 2rem;
+  }
 }
 @media (max-width: 768px) {
-.whotitle p{
-    
+  .whotitle p {
     position: relative;
     padding: 1rem;
     width: 90%;
-
+  }
 }
+@media (max-width: 480px) {
+  .Who {
+    padding: 0.75rem;
+  }
 
+  .Who h1 {
+    font-size: 2.25rem;
+    margin: 0.5rem 1rem;
+    text-align: center;
+  }
+
+  .whotitle {
+    padding-top: 2rem;
+  }
+
+  .whotitle p {
+    width: 100%;
+    margin: 0;
+    font-size: 1.05rem;
+  }
+
+  .cardimg {
+    border-width: 1px;
+  }
 }

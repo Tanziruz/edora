@@ -21,7 +21,7 @@
 }
 
 .class-card {
- background-color: #91CA6B;
+  background-color: #91ca6b;
   color: white;
   padding: 25px 20px;
   border-radius: 15px;
@@ -44,4 +44,55 @@
 .class-card p {
   font-size: 0.9rem;
   opacity: 0.95;
+}
+
+@media (max-width: 1024px) {
+  .class-container {
+    padding: 40px 16px;
+  }
+
+  .class-title {
+    font-size: 1.75rem;
+  }
+
+  .class-card {
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .class-container {
+    padding: 32px 14px;
+  }
+
+  .class-title {
+    font-size: 1.6rem;
+  }
+
+  .class-grid {
+    max-width: 100%;
+    gap: 16px;
+  }
+
+  .class-card {
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .class-container {
+    padding: 28px 12px;
+  }
+
+  .class-title {
+    font-size: 1.45rem;
+  }
+
+  .class-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .class-card p {
+    font-size: 0.85rem;
+  }
 }

@@ -1,0 +1,27 @@
+.classes-page {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  padding: 0 2rem 4rem;
+}
+
+@media (max-width: 1024px) {
+  .classes-page {
+    gap: 3.5rem;
+    padding: 0 1.5rem 3.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .classes-page {
+    gap: 3rem;
+    padding: 0 1.25rem 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .classes-page {
+    gap: 2.5rem;
+    padding: 0 1rem 2.5rem;
+  }
+}

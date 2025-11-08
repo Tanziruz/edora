@@ -57,3 +57,69 @@
   border-radius: 50%;
   padding: 10px;
 }
+
+@media (max-width: 1024px) {
+  .courses-container {
+    padding: 50px 18px;
+  }
+
+  .courses-title {
+    font-size: 1.8rem;
+  }
+
+  .courses-grid {
+    gap: 20px;
+    max-width: 900px;
+  }
+}
+
+@media (max-width: 768px) {
+  .courses-container {
+    padding: 40px 16px;
+  }
+
+  .courses-title {
+    font-size: 1.6rem;
+  }
+
+  .courses-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 32px;
+  }
+
+  .courses-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+  }
+
+  .course-card {
+    padding: 24px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .courses-container {
+    padding: 32px 14px;
+  }
+
+  .courses-title {
+    font-size: 1.45rem;
+  }
+
+  .courses-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .course-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .course-card p {
+    font-size: 0.85rem;
+  }
+
+  .course-image {
+    width: 60px;
+    height: 60px;
+  }
+}

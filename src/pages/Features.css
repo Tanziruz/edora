@@ -7,7 +7,11 @@
 .hero {
   text-align: center;
   padding: 4rem 0;
-  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--secondary-color) 100%
+  );
   color: white;
   border-radius: 1rem;
   margin-bottom: 4rem;
@@ -179,6 +183,40 @@
   transform: translateY(-2px);
 }
 
+@media (max-width: 1024px) {
+  .features {
+    padding: 0 1.5rem;
+  }
+
+  .hero {
+    padding: 3.5rem 1.25rem;
+    margin-bottom: 3.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2.75rem;
+  }
+
+  .hero p {
+    font-size: 1.35rem;
+  }
+
+  .featureGrid,
+  .testimonialGrid {
+    gap: 1.75rem;
+  }
+
+  .workflow h2,
+  .testimonials h2,
+  .cta h2 {
+    font-size: 2.25rem;
+  }
+
+  .cta {
+    padding: 3.5rem;
+  }
+}
+
 @media (max-width: 768px) {
   .hero {
     padding: 3rem 1rem;
@@ -202,5 +240,42 @@
 
   .testimonialGrid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .features {
+    padding: 0 1rem;
+  }
+
+  .hero {
+    padding: 2.5rem 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+  }
+
+  .featureCard,
+  .testimonialCard {
+    padding: 1.75rem;
+  }
+
+  .workflow h2,
+  .testimonials h2,
+  .cta h2 {
+    font-size: 2rem;
+  }
+
+  .cta {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .ctaButton {
+    width: 100%;
   }
 }

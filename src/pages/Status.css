@@ -7,7 +7,11 @@
 .hero {
   text-align: center;
   padding: 4rem 0;
-  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--secondary-color) 100%
+  );
   color: white;
   border-radius: 1rem;
   margin-bottom: 4rem;
@@ -81,27 +85,27 @@
 }
 
 .operational {
-  background-color: #4CAF50;
+  background-color: #4caf50;
   color: white;
 }
 
 .degraded {
-  background-color: #FFC107;
+  background-color: #ffc107;
   color: black;
 }
 
 .resolved {
-  background-color: #2196F3;
+  background-color: #2196f3;
   color: white;
 }
 
 .completed {
-  background-color: #4CAF50;
+  background-color: #4caf50;
   color: white;
 }
 
 .unknown {
-  background-color: #9E9E9E;
+  background-color: #9e9e9e;
   color: white;
 }
 
@@ -256,6 +260,39 @@
   transform: translateY(-2px);
 }
 
+@media (max-width: 1024px) {
+  .status {
+    padding: 0 1.5rem;
+  }
+
+  .hero {
+    padding: 3.5rem 1.25rem;
+    margin-bottom: 3.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2.75rem;
+  }
+
+  .hero p {
+    font-size: 1.35rem;
+  }
+
+  .statusHeader,
+  .systemHeader {
+    gap: 1rem;
+  }
+
+  .systemsGrid,
+  .timeline {
+    gap: 1.75rem;
+  }
+
+  .subscribe {
+    padding: 3.5rem;
+  }
+}
+
 @media (max-width: 768px) {
   .hero {
     padding: 3rem 1rem;
@@ -292,5 +329,41 @@
   .secondaryButton {
     width: 100%;
     text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .status {
+    padding: 0 1rem;
+  }
+
+  .hero {
+    padding: 2.5rem 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+  }
+
+  .systemsGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .incident {
+    padding: 1.75rem;
+  }
+
+  .subscribe,
+  .support {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .subscribeForm {
+    gap: 0.75rem;
   }
 }

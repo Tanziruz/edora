@@ -7,7 +7,11 @@
 .hero {
   text-align: center;
   padding: 4rem 0;
-  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--secondary-color) 100%
+  );
   color: white;
   border-radius: 1rem;
   margin-bottom: 4rem;
@@ -239,6 +243,43 @@
   transform: translateY(-2px);
 }
 
+@media (max-width: 1024px) {
+  .careers {
+    padding: 0 1.5rem;
+  }
+
+  .hero {
+    padding: 3.5rem 1.25rem;
+    margin-bottom: 3.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2.75rem;
+  }
+
+  .hero p {
+    font-size: 1.35rem;
+  }
+
+  .mission h2,
+  .values h2,
+  .benefits h2,
+  .openings h2,
+  .contact h2 {
+    font-size: 2.25rem;
+  }
+
+  .valueGrid,
+  .benefitGrid,
+  .positionGrid {
+    gap: 1.75rem;
+  }
+
+  .contact {
+    padding: 3.5rem 2.5rem;
+  }
+}
+
 @media (max-width: 768px) {
   .hero {
     padding: 3rem 1rem;
@@ -265,5 +306,40 @@
   .applyButton {
     width: 100%;
     text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .careers {
+    padding: 0 1rem;
+  }
+
+  .hero {
+    padding: 2.5rem 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+  }
+
+  .mission p,
+  .valueCard p,
+  .benefitCard p,
+  .positionCard p,
+  .contact p {
+    font-size: 1.05rem;
+  }
+
+  .contact {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .contactButton,
+  .applyButton {
+    padding: 0.85rem 1.5rem;
   }
 }

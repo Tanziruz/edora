@@ -18,7 +18,7 @@
 
 .header p {
   font-size: 1.25rem;
-  color: #6B7280;
+  color: #6b7280;
 }
 
 .planGrid {
@@ -43,14 +43,14 @@
 }
 
 .recommended {
-  border: 2px solid #4F46E5;
+  border: 2px solid #4f46e5;
 }
 
 .recommendedBadge {
   position: absolute;
   top: 1rem;
   right: 1rem;
-  background-color: #4F46E5;
+  background-color: #4f46e5;
   color: white;
   padding: 0.25rem 0.75rem;
   border-radius: 9999px;
@@ -82,11 +82,11 @@
 
 .period {
   font-size: 1.125rem;
-  color: #6B7280;
+  color: #6b7280;
 }
 
 .description {
-  color: #6B7280;
+  color: #6b7280;
   font-size: 1rem;
 }
 
@@ -101,11 +101,11 @@
   align-items: center;
   gap: 0.75rem;
   padding: 0.5rem 0;
-  color: #4B5563;
+  color: #4b5563;
 }
 
 .checkmark {
-  color: #4F46E5;
+  color: #4f46e5;
   font-weight: bold;
 }
 
@@ -121,22 +121,22 @@
 }
 
 .primaryButton {
-  background-color: #4F46E5;
+  background-color: #4f46e5;
   color: white;
 }
 
 .primaryButton:hover {
-  background-color: #4338CA;
+  background-color: #4338ca;
 }
 
 .secondaryButton {
   background-color: white;
-  color: #4F46E5;
-  border: 2px solid #4F46E5;
+  color: #4f46e5;
+  border: 2px solid #4f46e5;
 }
 
 .secondaryButton:hover {
-  background-color: #F5F3FF;
+  background-color: #f5f3ff;
 }
 
 .faq {
@@ -165,8 +165,38 @@
 }
 
 .faqItem p {
-  color: #6B7280;
+  color: #6b7280;
   line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .pricing {
+    padding: 3rem 1.5rem;
+  }
+
+  .header {
+    margin-bottom: 3.5rem;
+  }
+
+  .header h1 {
+    font-size: 2.5rem;
+  }
+
+  .header p {
+    font-size: 1.15rem;
+  }
+
+  .plan {
+    padding: 1.75rem;
+  }
+
+  .faq {
+    margin-top: 5rem;
+  }
+
+  .faq h2 {
+    font-size: 1.9rem;
+  }
 }
 
 @media (max-width: 768px) {
@@ -184,5 +214,35 @@
 
   .faqGrid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .pricing {
+    padding: 1.75rem 0.75rem;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .header p {
+    font-size: 1.05rem;
+  }
+
+  .plan {
+    padding: 1.5rem;
+  }
+
+  .amount {
+    font-size: 2.5rem;
+  }
+
+  .faq {
+    margin-top: 4rem;
+  }
+
+  .faq h2 {
+    font-size: 1.8rem;
   }
 }

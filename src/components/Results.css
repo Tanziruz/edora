@@ -35,7 +35,7 @@
   transition: all 0.7s ease;
   background: white;
   border-radius: 16px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
   padding: 30px 20px;
 }
 
@@ -62,4 +62,77 @@
 .result-card p {
   font-size: 0.95rem;
   color: #444;
+}
+
+@media (max-width: 1024px) {
+  .results-container {
+    padding: 50px 18px;
+  }
+
+  .results-title {
+    font-size: 1.8rem;
+  }
+
+  .results-slider {
+    height: 230px;
+  }
+}
+
+@media (max-width: 768px) {
+  .results-container {
+    padding: 40px 16px;
+  }
+
+  .results-title {
+    font-size: 1.6rem;
+  }
+
+  .results-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 32px;
+  }
+
+  .results-slider {
+    max-width: 520px;
+    height: 220px;
+  }
+
+  .result-card {
+    padding: 24px 18px;
+  }
+
+  .result-card h3 {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .results-container {
+    padding: 32px 14px;
+  }
+
+  .results-title {
+    font-size: 1.4rem;
+  }
+
+  .results-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .results-slider {
+    height: auto;
+    min-height: 220px;
+  }
+
+  .result-card {
+    position: relative;
+    left: 0;
+    opacity: 1;
+    margin-bottom: 1.5rem;
+  }
+
+  .result-image {
+    width: 70px;
+    height: 70px;
+  }
 }

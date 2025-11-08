@@ -2,3 +2,21 @@
   width: 100%;
   overflow-x: hidden;
 }
+
+@media (max-width: 1024px) {
+  .home {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .home {
+    padding: 0 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home {
+    padding: 0 1rem;
+  }
+}

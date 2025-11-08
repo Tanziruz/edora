@@ -1,65 +1,63 @@
-import React, { useState } from 'react';
-import './Contact.css';
+import React, { useState } from "react";
+import "./Contact.css";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    organization: '',
-    message: ''
+    name: "",
+    email: "",
+    organization: "",
+    message: "",
   });
 
   const handleSubmit = (e) => {
     e.preventDefault();
     // Handle form submission here
-    console.log('Form submitted:', formData);
+    console.log("Form submitted:", formData);
   };
 
   const handleChange = (e) => {
     setFormData({
       ...formData,
-      [e.target.name]: e.target.value
+      [e.target.name]: e.target.value,
     });
   };
 
   const officeLocations = [
     {
-      city: 'San Francisco',
-      address: '123 Tech Street, SF, CA 94105',
-      phone: '+91 9064704626 (my actual number... dont prank call plz :) )'
+      city: "San Francisco",
+      address: "123 Tech Street, SF, CA 94105",
+      phone: "+91 9064704626 (my actual number... dont prank call plz :) )",
     },
     {
-      city: 'New York',
-      address: '456 Innovation Ave, NY, NY 10013',
-      phone: '+91 9064704626 (my actual number... dont prank call plz :) )'
-    }
+      city: "New York",
+      address: "456 Innovation Ave, NY, NY 10013",
+      phone: "+91 9064704626 (my actual number... dont prank call plz :) )",
+    },
   ];
 
   const team = {
-    name: 'Jeet',
-    role: 'Chief Technical Officer',
-    email: 'jeet@edora.com'
+    name: "Jeet",
+    role: "Chief Technical Officer",
+    email: "jeet@edora.com",
   };
 
   return (
-    <div className={styles.contact}>
-      <section className={styles.hero}>
+    <div className="contact">
+      <section className="hero">
         <h1>Contact Us</h1>
         <p>We're here to help with any questions you may have</p>
       </section>
 
-      <section className={styles.content}>
-        <div className={styles.contactInfo}>
-          <div className={styles.infoCard}>
+      <section className="content">
+        <div className="contactInfo">
+          <div className="infoCard">
             <h2>Get in Touch</h2>
             <p>Our team is ready to help you with any questions or concerns.</p>
-            
-            <div className={styles.teamContact}>
+
+            <div className="teamContact">
               <h3>Your Primary Contact</h3>
-              <div className={styles.teamMember}>
-                <div className={styles.avatar}>
-                  {team.name[0]}
-                </div>
+              <div className="teamMember">
+                <div className="avatar">{team.name[0]}</div>
                 <div>
                   <h4>{team.name}</h4>
                   <p>{team.role}</p>
@@ -68,10 +66,10 @@ const Contact = () => {
               </div>
             </div>
 
-            <div className={styles.offices}>
+            <div className="offices">
               <h3>Our Offices</h3>
               {officeLocations.map((location, index) => (
-                <div key={index} className={styles.office}>
+                <div key={index} className="office">
                   <h4>{location.city}</h4>
                   <p>{location.address}</p>
                   <p>{location.phone}</p>
@@ -81,10 +79,10 @@ const Contact = () => {
           </div>
         </div>
 
-        <div className={styles.contactForm}>
+        <div className="contactForm">
           <h2>Send Us a Message</h2>
           <form onSubmit={handleSubmit}>
-            <div className={styles.formGroup}>
+            <div className="formGroup">
               <label htmlFor="name">Name</label>
               <input
                 type="text"
@@ -96,7 +94,7 @@ const Contact = () => {
               />
             </div>
 
-            <div className={styles.formGroup}>
+            <div className="formGroup">
               <label htmlFor="email">Email</label>
               <input
                 type="email"
@@ -108,7 +106,7 @@ const Contact = () => {
               />
             </div>
 
-            <div className={styles.formGroup}>
+            <div className="formGroup">
               <label htmlFor="organization">Organization</label>
               <input
                 type="text"
@@ -120,7 +118,7 @@ const Contact = () => {
               />
             </div>
 
-            <div className={styles.formGroup}>
+            <div className="formGroup">
               <label htmlFor="message">Message</label>
               <textarea
                 id="message"
@@ -132,17 +130,17 @@ const Contact = () => {
               ></textarea>
             </div>
 
-            <button type="submit" className={styles.submitButton}>
+            <button type="submit" className="submitButton">
               Send Message
             </button>
           </form>
         </div>
       </section>
 
-      <section className={styles.support}>
+      <section className="support">
         <h2>Need Technical Support?</h2>
         <p>Check out our help center for immediate assistance.</p>
-        <a href="/support" className={styles.supportButton}>
+        <a href="/support" className="supportButton">
           Visit Help Center
         </a>
       </section>

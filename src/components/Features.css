@@ -18,7 +18,7 @@
 
 .subtitle {
   font-size: 1.125rem;
-  color: #6B7280;
+  color: #6b7280;
   line-height: 1.7;
 }
 
@@ -42,7 +42,7 @@
 .feature:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-background-color: #f6fff0cb;
+  background-color: #f6fff0cb;
 }
 
 .iconContainer {
@@ -51,7 +51,7 @@ background-color: #f6fff0cb;
   justify-content: center;
   width: 3rem;
   height: 3rem;
-  background-color: #F3F4F6;
+  background-color: #f3f4f6;
   border-radius: 0.75rem;
   margin-bottom: 1.25rem;
 }
@@ -68,8 +68,26 @@ background-color: #f6fff0cb;
 }
 
 .featureDescription {
-  color: #6B7280;
+  color: #6b7280;
   line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .features {
+    padding: 4rem 1.25rem;
+  }
+
+  .title {
+    font-size: 2.25rem;
+  }
+
+  .grid {
+    gap: 1.75rem;
+  }
+
+  .feature {
+    padding: 1.75rem;
+  }
 }
 
 @media (max-width: 768px) {
@@ -84,5 +102,31 @@ background-color: #f6fff0cb;
   .grid {
     grid-template-columns: 1fr;
     padding: 0 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .features {
+    padding: 2.5rem 0.75rem;
+  }
+
+  .title {
+    font-size: 1.75rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .feature {
+    padding: 1.5rem;
+  }
+
+  .featureTitle {
+    font-size: 1.1rem;
+  }
+
+  .featureDescription {
+    font-size: 0.95rem;
   }
 }

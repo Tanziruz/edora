@@ -7,7 +7,11 @@
 .hero {
   text-align: center;
   padding: 4rem 0;
-  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--secondary-color) 100%
+  );
   color: white;
   border-radius: 1rem;
   margin-bottom: 4rem;
@@ -211,6 +215,38 @@
   transform: translateY(-2px);
 }
 
+@media (max-width: 1024px) {
+  .contact {
+    padding: 0 1.5rem;
+  }
+
+  .hero {
+    padding: 3.5rem 1.25rem;
+    margin-bottom: 3.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2.75rem;
+  }
+
+  .hero p {
+    font-size: 1.35rem;
+  }
+
+  .content {
+    gap: 3rem;
+  }
+
+  .contactForm,
+  .infoCard {
+    padding: 1.75rem;
+  }
+
+  .support {
+    padding: 3.5rem;
+  }
+}
+
 @media (max-width: 968px) {
   .content {
     grid-template-columns: 1fr;
@@ -237,5 +273,38 @@
   .contactForm,
   .infoCard {
     padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact {
+    padding: 0 1rem;
+  }
+
+  .hero {
+    padding: 2.5rem 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+  }
+
+  .content {
+    gap: 2rem;
+  }
+
+  .contactForm,
+  .infoCard,
+  .support {
+    padding: 2rem 1.25rem;
+  }
+
+  .supportButton,
+  .submitButton {
+    padding: 0.85rem 1.5rem;
   }
 }

@@ -1,10 +1,12 @@
+@import "tailwindcss";
+
 :root {
-  --primary-color: #4F46E5;
-  --primary-dark: #4338CA;
+  --primary-color: #4f46e5;
+  --primary-dark: #4338ca;
   --text-primary: #111827;
-  --text-secondary: #4B5563;
-  --background-light: #F3F4F6;
-  --white: #FFFFFF;
+  --text-secondary: #4b5563;
+  --background-light: #f3f4f6;
+  --white: #ffffff;
 }
 
 * {
@@ -14,8 +16,8 @@
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
